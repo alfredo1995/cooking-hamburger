@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ingredient
+  - CooldownButton
+  - ButtonBun
+  - Bun
+  - ButtonFinish
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Bread
+    uniqueID: 2536809851
+    locked: 0
+  - name: Hamburguer
+    uniqueID: 1354696311
+    locked: 0
+  - name: Sauce
+    uniqueID: 2581176793
+    locked: 0
+  - name: Fried Onion
+    uniqueID: 3032175663
+    locked: 0
+  - name: Bacon
+    uniqueID: 354855491
+    locked: 0
+  - name: Furniture
+    uniqueID: 313578449
+    locked: 0
